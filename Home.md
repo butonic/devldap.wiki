@@ -1,3 +1,3 @@
 Links:
-http://www.zytrax.com/books/ldap/
-http://ldapwiki.com/wiki/Main
+* LDAP for Rocket Scientists - http://www.zytrax.com/books/ldap/
+* LDAP Wiki - http://ldapwiki.com/wiki/Main
